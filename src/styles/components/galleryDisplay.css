@@ -1,0 +1,22 @@
+
+.galleryDisplay{
+    max-width: 1100px;
+    margin: 0px auto;
+}
+.lg-react-element {
+    column-count: 3;
+    column-gap: 10px;
+}
+
+.galleryDisplay img {
+    max-width: 100%;
+    display: block;
+    padding: 5px 0px;
+    border-radius: 20px;
+    transition: transform 0.2s;
+}
+
+.galleryDisplay img:hover {
+    filter: opacity(.9);
+    transform: scale(1.01);
+}

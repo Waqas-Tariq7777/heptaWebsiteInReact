@@ -1,0 +1,57 @@
+.features {
+  background-color: rgb(244, 243, 243);
+  padding-bottom: 30px;
+  padding-top: 30px;
+}
+.features-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  justify-items: center;
+  gap: 20px;
+}
+
+.item {
+  text-align: center;
+  max-width: 300px;
+  line-height: 30px;
+}
+
+.item img {
+  width: 20%;
+}
+
+.item h3 {
+  font-size: 25px;
+}
+
+.item p {
+  color: gray;
+}
+@media only screen and (max-width: 768px) {
+
+  /*Features*/
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .item {
+    max-width: 600px;
+  }
+
+  .top-content-2 h2 {
+    font-size: 30px;
+  }
+
+}
+
+@media only screen and (min-width: 769px) and (max-width:900px) {
+  /*Features*/
+  .features-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+}
+
+@media only screen and (min-width:901px) and (max-width: 1200px) {
+
+}
