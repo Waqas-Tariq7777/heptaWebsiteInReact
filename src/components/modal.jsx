@@ -1,5 +1,4 @@
 import '../styles/components/modal.css';
-import popupVideo from '../assets/videos/1.mp4';
 
 export default function Modal({ modal, toggleModal }) {
     return (
